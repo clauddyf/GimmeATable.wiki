@@ -6,4 +6,4 @@ Welcome to the GimmeATable wiki!
     * Frontend Routes
     * Backend ROutes
 
-[Gimmeatable on heroku](gimmeatable.herokuapp.com)
+[Gimmeatable on heroku](https://gimmeatable.herokuapp.com)
